@@ -1,10 +1,9 @@
 import React from 'react';
-import ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
 import { App } from './App';
 import { toInitialType } from './types/InitialType';
 import { toBoundaryType } from './types/BoundaryType';
 
-import reportWebVitals from './reportWebVitals';
 import './index.css';
 
 type Query = {
@@ -28,7 +27,7 @@ const interval = parseInt(queries['interval'] ?? '10');
 const cellSize = parseInt(queries['cellsize'] ?? '8');
 const boundary = toBoundaryType(queries['boundary']);
 
-ReactDOM.render(
+createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
     <App
       initType={init}
@@ -40,11 +39,5 @@ ReactDOM.render(
       size={cellSize}
       boundary={boundary}
     />
-  </React.StrictMode>,
-  document.getElementById('root')
+  </React.StrictMode>
 );
-
-// If you want to start measuring performance in your app, pass a function
-// to log results (for example: reportWebVitals(console.log))
-// or send to an analytics endpoint. Learn more: https://bit.ly/CRA-vitals
-reportWebVitals();

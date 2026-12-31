@@ -50,3 +50,11 @@ You can change some paramters using URL query.
 ### Reference
 
 - Joel L. Schiff著, 梅雄博司, セルオートマトン, 共立出版 (2011) 
+
+### Development
+
+Built with Vite + React + TypeScript.
+
+- `npm run dev` — start the dev server
+- `npm test` — run tests (Vitest)
+- `npm run build` — type-check and build into `docs/`, which GitHub Pages serves

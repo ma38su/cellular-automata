@@ -1,7 +1,7 @@
 import React from 'react';
 import { CellAutomata } from './components/CellAutomata';
-import { BoundaryType } from './types/BoundaryType';
-import { InitialType } from './types/InitialType';
+import type { BoundaryType } from './types/BoundaryType';
+import type { InitialType } from './types/InitialType';
 
 function toStateMachine(rule: number) {
   const rules = [];
@@ -90,7 +90,7 @@ type Props = {
 
 type State = {
   cells: boolean[];
-  comps: JSX.Element[];
+  comps: React.JSX.Element[];
 };
 
 function initState(type: InitialType, batch: number, length: number, cellSize: number) {
